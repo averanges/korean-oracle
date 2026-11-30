@@ -1,0 +1,8 @@
+/* Locally hosted subsets; original font licenses accompany the files. */
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url('./assets/fonts/cormorant-garamond-400.woff2?v=b0cc989ae042') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url('./assets/fonts/cormorant-garamond-500.woff2?v=b0cc989ae042') format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url('./assets/fonts/cormorant-garamond-600.woff2?v=b0cc989ae042') format('woff2')}
+@font-face{font-family:'Noto Serif KR';font-style:normal;font-weight:400;font-display:swap;src:url('./assets/fonts/noto-serif-kr-400.woff2?v=b0cc989ae042') format('woff2')}
+@font-face{font-family:'Noto Serif KR';font-style:normal;font-weight:500;font-display:swap;src:url('./assets/fonts/noto-serif-kr-500.woff2?v=b0cc989ae042') format('woff2')}
+@font-face{font-family:'Noto Serif KR';font-style:normal;font-weight:600;font-display:swap;src:url('./assets/fonts/noto-serif-kr-600.woff2?v=b0cc989ae042') format('woff2')}
+@font-face{font-family:'Noto Serif KR';font-style:normal;font-weight:700;font-display:swap;src:url('./assets/fonts/noto-serif-kr-700.woff2?v=b0cc989ae042') format('woff2')}

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#100b12">
+<style>
+#boot{position:fixed;inset:0;z-index:1000;display:grid;place-content:center;gap:20px;background:#100b12;color:#d6b781;text-align:center;padding:28px;font:19px/1.5 Georgia,serif}
+#boot[hidden]{display:none}#boot .sigil{display:block;font-size:48px;animation:connect 2s ease-in-out infinite}#boot p{max-width:28em;margin:0}#boot button{font:inherit;color:inherit;background:#29121e;border:1px solid #b98d56;padding:12px 24px;min-height:44px;margin:auto}#boot button[hidden]{display:none}@keyframes connect{50%{opacity:.4;transform:rotate(45deg)}}@media(prefers-reduced-motion:reduce){#boot .sigil{animation:none}}
+</style>
+<script>
+window.ORACLE_VERSION='b0cc989ae042';window.ORACLE_BOOT={fail:function(){var box=document.getElementById('boot');if(!box)return;box.hidden=false;document.getElementById('boot-message').textContent='Связь с высшими силами прервалась. Проверь соединение и попробуй снова.';document.getElementById('boot-retry').hidden=false;},done:function(){document.getElementById('boot').hidden=true;performance.mark('oracle-ready');}};
+</script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%23100b12'/%3E%3Cpath d='M23 5A12 12 0 1 0 23 27 13 13 0 0 1 23 5Z' fill='%23c6a16a'/%3E%3C/svg%3E">
+  <meta name="description" content="Три послания судьбы. Мистическая колода корейских слов и один ежедневный ритуал.">
+  <title>Корейский оракул</title>
+  <link rel="preload" as="style" href="./style.css?v=b0cc989ae042" onload="this.onload=null;this.rel='stylesheet'" onerror="window.ORACLE_BOOT.fail()">
+  <script type="module" src="./app.js?v=b0cc989ae042" onerror="window.ORACLE_BOOT.fail()"></script>
+</head>
+<body>
+<div id="boot" role="status" aria-live="polite"><span class="sigil" aria-hidden="true">✧</span><p id="boot-message">Высшие силы устанавливают связь с твоим устройством…</p><button id="boot-retry" hidden onclick="location.reload()">Попробовать снова</button></div>
+  <div class="scene-background" aria-hidden="true"></div>
+  <div class="atmosphere" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="site-shell">
+    <header class="masthead">
+      <a href="#ritual" class="brand" aria-label="Корейский оракул — расклад">
+        <svg class="moon-seal" viewBox="0 0 160 76" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="80" cy="39" r="24"/><circle cx="80" cy="39" r="28" opacity=".45"/><path d="M39 19a24 24 0 1 0 0 40 27 27 0 0 1 0-40Zm82 0a24 24 0 1 1 0 40 27 27 0 0 0 0-40Z"/><path d="M80 1v7m0 63v4M43 4l6 11m62-11-6 11M20 37H6m148 0h-14M54 10l5 10m42-10-5 10M64 2l3 13m29-13-3 13M27 9l10 10m96-10-10 10M58 65l-4 8m48-8 4 8M46 28l-10-4m88 0-10 4"/><path d="m80 22 4 12 12 5-12 4-4 12-4-12-12-4 12-5Z" fill="currentColor" fill-opacity=".16"/></g></svg>
+        <span>Корейский оракул</span>
+      </a>
+      <div class="header-rule" aria-hidden="true"><span>✧</span></div>
+    </header>
+    <main id="main" tabindex="-1"><p class="loading">Устанавливаем связь с потусторонним Сеулом…</p></main>
+    <nav class="navigation" aria-label="Основная навигация">
+      <a href="#ritual" data-page="ritual"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="4" width="16" height="24" rx="2"/><path d="m16 9 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/></svg><span>Расклад</span></a>
+      <a href="#collection" data-page="collection"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 8 15 4l12 4v21l-12-4-10 4Z M15 4v21M8 12l4-2m-4 7 4-2m7-4 5 2m-5 4 5 2"/></svg><span>Колода</span></a>
+      <a href="#history" data-page="history"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11"/><path d="M16 8v9l6 3M4 6v6h6"/></svg><span>История</span></a>
+    </nav>
+  </div>
+  <dialog id="card-dialog" class="card-dialog" aria-labelledby="detail-title"></dialog>
+  <aside id="debug" hidden></aside>
+  <p id="announcement" class="visually-hidden" role="status"></p>
+</body>
+</html>
